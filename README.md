@@ -1,0 +1,2 @@
+# learnease
+an ai teacher
